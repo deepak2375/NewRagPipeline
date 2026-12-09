@@ -1,0 +1,24 @@
+[project]
+name = "newragpipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "llama-index>=0.14.26",
+    "llama-index-embeddings-huggingface>=0.9.0",
+    "llama-index-llms-ollama>=0.12.0",
+    "llama-index-readers-file>=0.8.0",
+    "openai>=1.52.1,<2",
+    "python-dotenv>=1.2.4",
+    "trulens-apps-llamaindex>=2.17.0",
+    "trulens-providers-litellm>=2.17.0",
+    "trulens-providers-openai>=2.17",
+]
+
+[project.scripts]
+newragpipeline = "newragpipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
